@@ -1,0 +1,12 @@
+# Ambiente virtual
+venv/
+
+# Cache de Python
+__pycache__/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
